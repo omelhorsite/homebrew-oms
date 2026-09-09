@@ -4,7 +4,7 @@ class Oms < Formula
   homepage "https://omelhorsite.pt"
   url "https://afonsopc.github.io/oms-packages/releases/oms/0.4.1/oms-0.4.1-any.tar.gz"
   version "0.4.1"
-  sha256 "4221b30389ad3d9a4e1aaf5dcdcf89bcbc44542f03f4209244b8925eb61eeef9"
+  sha256 "f70b20db8a3a96fe66fc95323745a0af4b52b600be9162b27ad2dc07bfab6ef3"
 
   depends_on "node"
 

@@ -8,12 +8,12 @@ class Omsf < Formula
 
   on_intel do
     url "https://afonsopc.github.io/oms-packages/releases/omsf/0.1.0/omsf-0.1.0-linux-amd64.tar.gz"
-    sha256 "a5b05a1987da5acbd57a73a3c13f989f2e1beaa4414855847605c3009664414d"
+    sha256 "ca06ec9f1488e497628e57429fd1876fd4cf89f77255065cb35e8a6eae77971b"
   end
 
   on_arm do
     url "https://afonsopc.github.io/oms-packages/releases/omsf/0.1.0/omsf-0.1.0-linux-arm64.tar.gz"
-    sha256 "4e00a86db987cf6f784d72ef7947203d4e54e0c6b0f9763517fb337c2ddc0656"
+    sha256 "39c87a46bfcffaa16af9d98752e406e69c7ed5a577000d1e1f6247f4e45d4d7c"
   end
 
   def install
