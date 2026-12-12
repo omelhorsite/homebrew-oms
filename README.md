@@ -2,12 +2,12 @@
 
 Homebrew tap for the omelhorsite command line tools. The formulas are generated
 by `tools/publish.sh` in
-[afonsopc/oms-packages](https://github.com/afonsopc/oms-packages) and download
-tarballs from <https://afonsopc.github.io/oms-packages>.
+[omelhorsite/oms-packages](https://github.com/omelhorsite/oms-packages) and download
+tarballs from <https://omelhorsite.github.io/oms-packages>.
 
 ```sh
-brew tap afonsopc/oms https://github.com/afonsopc/homebrew-oms
-brew trust afonsopc/oms
+brew tap omelhorsite/oms https://github.com/omelhorsite/homebrew-oms
+brew trust omelhorsite/oms
 brew install oms
 brew install omsf   # Linux only for now
 ```
@@ -21,6 +21,6 @@ trusted, so `brew trust` is required rather than advisory.
 | `omsf` | 0.1.0 | Linux amd64 and arm64, needs fuse3 |
 
 Debian and Ubuntu users can use the signed apt repository instead, which is
-described on <https://afonsopc.github.io/oms-packages>.
+described on <https://omelhorsite.github.io/oms-packages>.
 
 Editing a formula here by hand is pointless: the next publish overwrites it.
