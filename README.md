@@ -1,9 +1,15 @@
-# homebrew-oms
+<p align="center">
+  <img src="./docs/brand/logo.svg" width="84" alt="O Melhor Site · Homebrew">
+</p>
+
+# O Melhor Site · Homebrew
 
 Homebrew tap for the omelhorsite command line tools. The formulas are generated
 by `tools/publish.sh` in
 [omelhorsite/oms-packages](https://github.com/omelhorsite/oms-packages) and download
 tarballs from <https://omelhorsite.github.io/oms-packages>.
+
+## Install the tools
 
 ```sh
 brew tap omelhorsite/oms https://github.com/omelhorsite/homebrew-oms
